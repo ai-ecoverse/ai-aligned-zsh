@@ -199,12 +199,16 @@ including a chezmoi-managed one.
 
 ## Related
 
-Part of the [AI Ecoverse](https://github.com/ai-ecoverse): see also
-[ai-aligned-git](https://github.com/ai-ecoverse/ai-aligned-git),
-[ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh),
-[ai-aligned-xcode](https://github.com/ai-ecoverse/ai-aligned-xcode),
-[ai-aligned-pkill](https://github.com/ai-ecoverse/ai-aligned-pkill) and
-[am-i-ai](https://github.com/ai-ecoverse/am-i-ai).
+Part of the [AI Ecoverse](https://github.com/ai-ecoverse/.github):
+
+- [ai-aligned-git](https://github.com/ai-ecoverse/ai-aligned-git) - Git wrapper: no `git add .` for agents, and their commits are attributed
+- [ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh) - GitHub CLI wrapper: agent actions show up as as-a-bot[bot] on your behalf
+- [ai-aligned-pkill](https://github.com/ai-ecoverse/ai-aligned-pkill) - GNU-semantics pkill and pgrep for agents on macOS
+- [ai-aligned-xcode](https://github.com/ai-ecoverse/ai-aligned-xcode) - Xcode toolchain shim: one simulator per agent, budgeted builds
+- [ai-aligned-chrome](https://github.com/ai-ecoverse/ai-aligned-chrome) - keeps test browsers out of the macOS login keychain
+- [ai-aligned-bq](https://github.com/ai-ecoverse/ai-aligned-bq) - BigQuery cost guardrails: mandatory dry run, per-query cap, daily budget
+- [ai-aligned-wrangler](https://github.com/ai-ecoverse/ai-aligned-wrangler) - steers agents from wrangler to the cf CLI
+- [am-i-ai](https://github.com/ai-ecoverse/am-i-ai) - the AI coding agent detection library most of these tools bundle
 
 ## License
 
