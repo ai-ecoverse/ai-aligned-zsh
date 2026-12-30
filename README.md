@@ -1,5 +1,7 @@
 # ai-aligned-zsh
 
+![A robot hand chops a wooden board with the name ai-aligned-zsh in two](https://raw.githubusercontent.com/ai-ecoverse/ai-aligned-zsh/main/docs/hero.webp)
+
 [![100% Vibe_Coded](https://img.shields.io/badge/100%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
 
 > **zsh: no matches found: your patience\***
